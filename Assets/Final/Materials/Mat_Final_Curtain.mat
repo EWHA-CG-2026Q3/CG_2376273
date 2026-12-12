@@ -26,7 +26,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _Cull: 0
-    - _Through: 0.35
+    - _Through: 1
     m_Colors:
     - _BrightColor: {r: 1, g: 0.97, b: 0.92, a: 1}
     - _ShadeColor: {r: 0.72, g: 0.68, b: 0.6, a: 1}
